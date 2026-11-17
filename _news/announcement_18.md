@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Gave an oral presentation at [Oxford Vision Group meeting](https://oxfordperceptionlab.github.io/oxvis.github.io/#next).
+Gave an oral presentation at [Oxford Vision Group meeting](https://oxfordperceptionlab.github.io/oxvis.github.io/#past).
