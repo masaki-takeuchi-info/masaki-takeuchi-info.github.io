@@ -25,3 +25,26 @@ nav_order: 3
 {% bibliography --group_by none --query @*[category=domestic]* %}
 
 </div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".publications ol.bibliography").forEach(function (ol) {
+    var items = ol.querySelectorAll(":scope > li");
+    var n = items.length;
+    items.forEach(function (li, i) {
+      var num = document.createElement("span");
+      num.className = "pub-number";
+      num.textContent = "[" + (n - i) + "] ";
+      var title = li.querySelector(".title");
+      (title || li).prepend(num);
+    });
+  });
+});
+</script>
+
+<style>
+.pub-number {
+  font-weight: bold;
+  margin-right: 0.3em;
+}
+</style>
